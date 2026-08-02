@@ -1,1 +1,3 @@
-# ASG_with_Loadbalancer
+Auto Scaling Group with Load Balancer
+
+Introduction
